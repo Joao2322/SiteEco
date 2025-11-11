@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados - EcoShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resultados.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <span class="leaf-icon">🌿</span>
+                <span class="brand-name">EcoShop</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="calculadora.html">Calculadora</a></li>
+            </ul>
+            <button class="login-btn">Login</button>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="results-header">
+        <div class="container">
+            <h1>Seus Resultados</h1>
+            <p>Análise completa de sua pegada ecológica</p>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="container">
+            <!-- Main Result Card -->
+            <div class="main-result-card">
+                <h2>Sua Pegada Ecológica Anual</h2>
+                <div class="result-display">
+                    <div class="result-number" id="pegadaTotal">0.0</div>
+                    <div class="result-unit">toneladas de CO₂</div>
+                </div>
+                <div class="result-comparison">
+                    <p>Comparação com a média:</p>
+                    <div class="comparison-bar">
+                        <div class="comparison-segment user">
+                            <span>Você</span>
+                        </div>
+                        <div class="comparison-segment average">
+                            <span>Média Brasil</span>
+                        </div>
+                        <div class="comparison-segment target">
+                            <span>Meta ODS 12</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breakdown Cards -->
+            <div class="breakdown-grid">
+                <div class="breakdown-card">
+                    <div class="breakdown-icon">🚗</div>
+                    <h3>Transporte</h3>
+                    <p class="breakdown-value">2.5 ton CO₂</p>
+                    <p class="breakdown-percentage">42%</p>
+                </div>
+
+                <div class="breakdown-card">
+                    <div class="breakdown-icon">💡</div>
+                    <h3>Energia</h3>
+                    <p class="breakdown-value">1.2 ton CO₂</p>
+                    <p class="breakdown-percentage">20%</p>
+                </div>
+
+                <div class="breakdown-card">
+                    <div class="breakdown-icon">🛍️</div>
+                    <h3>Consumo</h3>
+                    <p class="breakdown-value">1.8 ton CO₂</p>
+                    <p class="breakdown-percentage">30%</p>
+                </div>
+
+                <div class="breakdown-card">
+                    <div class="breakdown-icon">♻️</div>
+                    <h3>Resíduos</h3>
+                    <p class="breakdown-value">0.5 ton CO₂</p>
+                    <p class="breakdown-percentage">8%</p>
+                </div>
+            </div>
+
+            <!-- Recommendations Section -->
+            <div class="recommendations-section">
+                <h2>Recomendações Personalizadas</h2>
+                <p class="recommendations-intro">Com base em sua análise, aqui estão as ações mais impactantes que você pode tomar:</p>
+
+                <div class="recommendations-grid">
+                    <div class="recommendation-card priority-high">
+                        <div class="priority-badge">Alta Prioridade</div>
+                        <h3>🚗 Reduzir Uso de Carro</h3>
+                        <p>
+                            Seu transporte é a maior fonte de emissões. Considere usar transporte público, 
+                            bicicleta ou trabalhar remotamente alguns dias por semana.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 1.5 ton CO₂/ano
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card priority-high">
+                        <div class="priority-badge">Alta Prioridade</div>
+                        <h3>🛍️ Consumo Consciente</h3>
+                        <p>
+                            Compre menos, mas melhor. Escolha produtos duráveis, reutilizáveis e de marcas sustentáveis. 
+                            Evite compras por impulso.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 0.9 ton CO₂/ano
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card priority-medium">
+                        <div class="priority-badge">Prioridade Média</div>
+                        <h3>💡 Eficiência Energética</h3>
+                        <p>
+                            Instale lâmpadas LED, desligue aparelhos em standby e considere energia renovável 
+                            para sua casa.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 0.6 ton CO₂/ano
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card priority-medium">
+                        <div class="priority-badge">Prioridade Média</div>
+                        <h3>♻️ Aumente a Reciclagem</h3>
+                        <p>
+                            Separe resíduos corretamente e procure programas de reciclagem em sua região. 
+                            Reduza o lixo que gera.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 0.3 ton CO₂/ano
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card priority-low">
+                        <div class="priority-badge">Prioridade Baixa</div>
+                        <h3>🥗 Alimentação Sustentável</h3>
+                        <p>
+                            Reduza consumo de carne, compre alimentos locais e orgânicos quando possível. 
+                            Minimize desperdício de alimentos.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 0.4 ton CO₂/ano
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card priority-low">
+                        <div class="priority-badge">Prioridade Baixa</div>
+                        <h3>✈️ Reduzir Viagens Aéreas</h3>
+                        <p>
+                            Viagens aéreas têm alto impacto. Considere alternativas como videoconferências 
+                            para reuniões de trabalho.
+                        </p>
+                        <div class="impact">
+                            <strong>Impacto Potencial:</strong> Redução de até 0.8 ton CO₂/ano
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Goals Section -->
+            <div class="goals-section">
+                <h2>Metas de Redução</h2>
+                <div class="goals-grid">
+                    <div class="goal-card">
+                        <h3>Meta de 1 Mês</h3>
+                        <p class="goal-target">5.5 ton CO₂</p>
+                        <p class="goal-reduction">Redução de 10%</p>
+                        <div class="goal-progress">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="goal-card">
+                        <h3>Meta de 6 Meses</h3>
+                        <p class="goal-target">4.5 ton CO₂</p>
+                        <p class="goal-reduction">Redução de 25%</p>
+                        <div class="goal-progress">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="goal-card">
+                        <h3>Meta de 1 Ano</h3>
+                        <p class="goal-target">3.0 ton CO₂</p>
+                        <p class="goal-reduction">Redução de 50%</p>
+                        <div class="goal-progress">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <a href="produtos.html" class="btn btn-primary">Comprar Produtos Sustentáveis</a>
+                <a href="calculadora.html" class="btn btn-outline">Recalcular Pegada</a>
+                <button class="btn btn-outline" onclick="downloadResults()">Baixar Relatório</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="leaf-icon">🌿</span>
+                        <span>EcoShop</span>
+                    </div>
+                    <p>Consumo responsável para um planeta melhor.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Termos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EcoShop. Todos os direitos reservados. Desenvolvido para o ODS 12.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/resultados.js"></script>
+</body>
+</html>

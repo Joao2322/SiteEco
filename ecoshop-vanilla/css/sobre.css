@@ -1,0 +1,338 @@
+/* ===== ABOUT HEADER ===== */
+.about-header {
+    background: linear-gradient(135deg, #4CAF50, #2196F3);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.about-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.about-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== MISSION SECTION ===== */
+.mission-section {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.mission-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.mission-text h2 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.mission-text p {
+    color: #666;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.mission-icon {
+    font-size: 8rem;
+    text-align: center;
+    opacity: 0.8;
+}
+
+/* ===== ODS DETAILED SECTION ===== */
+.ods-detailed {
+    padding: 4rem 0;
+    background-color: #f5f5f5;
+}
+
+.ods-detailed h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.ods-intro {
+    text-align: center;
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+}
+
+.ods-targets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.target-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.target-card:hover {
+    transform: translateY(-5px);
+}
+
+.target-card h3 {
+    color: #4CAF50;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.target-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ===== SUSTAINABILITY SECTION ===== */
+.sustainability-section {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.sustainability-section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 3rem;
+}
+
+.sustainability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.sustainability-card {
+    background: linear-gradient(135deg, #f0f9f7, #e3f2fd);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.sustainability-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.sustainability-card h3 {
+    color: #333;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.sustainability-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ===== FOOTPRINT SECTION ===== */
+.footprint-section {
+    padding: 4rem 0;
+    background-color: #f5f5f5;
+}
+
+.footprint-section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 3rem;
+}
+
+.footprint-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.footprint-text h3 {
+    color: #333;
+    font-size: 1.3rem;
+    margin: 1.5rem 0 1rem;
+}
+
+.footprint-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.footprint-list {
+    list-style: none;
+    padding: 0;
+}
+
+.footprint-list li {
+    padding: 0.75rem 0;
+    color: #666;
+    border-bottom: 1px solid #ddd;
+}
+
+.footprint-list li:last-child {
+    border-bottom: none;
+}
+
+.footprint-list strong {
+    color: #4CAF50;
+}
+
+.footprint-example {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footprint-example h4 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.footprint-bar {
+    display: flex;
+    height: 100px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    gap: 2px;
+}
+
+.footprint-segment {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+.footprint-segment.transport {
+    background-color: #FF6B6B;
+}
+
+.footprint-segment.energy {
+    background-color: #4ECDC4;
+}
+
+.footprint-segment.consumption {
+    background-color: #FFE66D;
+    color: #333;
+}
+
+.footprint-segment.waste {
+    background-color: #95E1D3;
+    color: #333;
+}
+
+.footprint-total {
+    text-align: center;
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* ===== REDUCE SECTION ===== */
+.reduce-section {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.reduce-section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 3rem;
+}
+
+.reduce-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.reduce-card {
+    background-color: #f0f9f7;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #4CAF50;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.reduce-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.reduce-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.reduce-card h3 {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.reduce-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .about-header h1 {
+        font-size: 2rem;
+    }
+
+    .mission-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footprint-content {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-icon {
+        font-size: 5rem;
+    }
+
+    .ods-detailed h2,
+    .sustainability-section h2,
+    .footprint-section h2,
+    .reduce-section h2 {
+        font-size: 2rem;
+    }
+
+    .footprint-bar {
+        height: 80px;
+    }
+}

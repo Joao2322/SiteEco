@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos Sustentáveis - EcoShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/produtos.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <span class="leaf-icon">🌿</span>
+                <span class="brand-name">EcoShop</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html" class="active">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="calculadora.html">Calculadora</a></li>
+            </ul>
+            <button class="login-btn">Login</button>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="products-header">
+        <div class="container">
+            <h1>Produtos Sustentáveis</h1>
+            <p>Escolha produtos que fazem bem para você e para o planeta</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <h3>Filtrar por Categoria</h3>
+            <div class="filters">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="alimentos">Alimentos</button>
+                <button class="filter-btn" data-category="roupas">Roupas</button>
+                <button class="filter-btn" data-category="eletronicos">Eletrônicos</button>
+                <button class="filter-btn" data-category="casa">Casa</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="alimentos">
+                    <div class="product-image">🥕</div>
+                    <h3>Alimentos Orgânicos</h3>
+                    <p class="product-description">Frutas e vegetais 100% orgânicos, sem pesticidas</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.5 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 49,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Alimentos Orgânicos" data-price="49.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="roupas">
+                    <div class="product-image">👕</div>
+                    <h3>Camiseta Eco-Friendly</h3>
+                    <p class="product-description">Algodão orgânico, tingimento natural</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 1.2 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 89,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Camiseta Eco-Friendly" data-price="89.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="eletronicos">
+                    <div class="product-image">🔋</div>
+                    <h3>Carregador Solar</h3>
+                    <p class="product-description">Carregador portátil com painel solar</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 2.1 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 159,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Carregador Solar" data-price="159.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="casa">
+                    <div class="product-image">🧴</div>
+                    <h3>Sabonete Natural</h3>
+                    <p class="product-description">Sabonete feito com óleos naturais</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.3 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 19,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Sabonete Natural" data-price="19.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="roupas">
+                    <div class="product-image">👖</div>
+                    <h3>Calça Jeans Sustentável</h3>
+                    <p class="product-description">Jeans feito com algodão reciclado</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 1.8 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 129,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Calça Jeans Sustentável" data-price="129.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="casa">
+                    <div class="product-image">♻️</div>
+                    <h3>Cesta Reutilizável</h3>
+                    <p class="product-description">Cesta de palha para compras</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.2 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 34,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Cesta Reutilizável" data-price="34.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="alimentos">
+                    <div class="product-image">☕</div>
+                    <h3>Café Sustentável</h3>
+                    <p class="product-description">Café de comércio justo e orgânico</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.8 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 39,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Café Sustentável" data-price="39.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="eletronicos">
+                    <div class="product-image">💡</div>
+                    <h3>Lâmpada LED Eco</h3>
+                    <p class="product-description">Lâmpada LED de baixo consumo</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.4 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 24,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Lâmpada LED Eco" data-price="24.90">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-category="casa">
+                    <div class="product-image">🧹</div>
+                    <h3>Escova de Bambu</h3>
+                    <p class="product-description">Escova de dentes feita com bambu biodegradável</p>
+                    <div class="product-info">
+                        <span class="carbon-footprint">🌱 0.1 kg CO₂</span>
+                        <span class="certification">✓ Certificado</span>
+                    </div>
+                    <div class="product-price">R$ 12,90</div>
+                    <button class="btn btn-primary btn-add-cart" data-product="Escova de Bambu" data-price="12.90">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="leaf-icon">🌿</span>
+                        <span>EcoShop</span>
+                    </div>
+                    <p>Consumo responsável para um planeta melhor.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Termos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EcoShop. Todos os direitos reservados. Desenvolvido para o ODS 12.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

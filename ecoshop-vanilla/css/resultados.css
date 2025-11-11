@@ -1,0 +1,353 @@
+/* ===== RESULTS HEADER ===== */
+.results-header {
+    background: linear-gradient(135deg, #4CAF50, #2196F3);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.results-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.results-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== RESULTS SECTION ===== */
+.results-section {
+    padding: 3rem 0;
+    background-color: #f5f5f5;
+}
+
+/* ===== MAIN RESULT CARD ===== */
+.main-result-card {
+    background: linear-gradient(135deg, #4CAF50, #2196F3);
+    color: white;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 3rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.main-result-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.result-display {
+    margin-bottom: 2rem;
+}
+
+.result-number {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.result-unit {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.result-comparison {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.result-comparison p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.comparison-bar {
+    display: flex;
+    gap: 1rem;
+    height: 60px;
+    margin-top: 1rem;
+}
+
+.comparison-segment {
+    flex: 1;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+.comparison-segment.user {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.comparison-segment.average {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.comparison-segment.target {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+/* ===== BREAKDOWN GRID ===== */
+.breakdown-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.breakdown-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.breakdown-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.breakdown-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.breakdown-card h3 {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.breakdown-value {
+    color: #4CAF50;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.breakdown-percentage {
+    color: #999;
+    font-size: 1rem;
+}
+
+/* ===== RECOMMENDATIONS SECTION ===== */
+.recommendations-section {
+    margin-bottom: 3rem;
+}
+
+.recommendations-section h2 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.recommendations-intro {
+    color: #666;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+    max-width: 800px;
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.recommendation-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.recommendation-card.priority-high {
+    border-left-color: #FF6B6B;
+}
+
+.recommendation-card.priority-medium {
+    border-left-color: #FFE66D;
+}
+
+.recommendation-card.priority-low {
+    border-left-color: #95E1D3;
+}
+
+.priority-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.recommendation-card.priority-high .priority-badge {
+    background-color: #FF6B6B;
+    color: white;
+}
+
+.recommendation-card.priority-medium .priority-badge {
+    background-color: #FFE66D;
+    color: #333;
+}
+
+.recommendation-card.priority-low .priority-badge {
+    background-color: #95E1D3;
+    color: #333;
+}
+
+.recommendation-card h3 {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.recommendation-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.impact {
+    background-color: #f5f5f5;
+    padding: 1rem;
+    border-radius: 4px;
+    color: #4CAF50;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ===== GOALS SECTION ===== */
+.goals-section {
+    margin-bottom: 3rem;
+}
+
+.goals-section h2 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.goals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.goal-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.goal-card h3 {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.goal-target {
+    color: #4CAF50;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.goal-reduction {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.goal-progress {
+    width: 100%;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4CAF50, #8BC34A);
+    transition: width 0.3s ease;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.action-buttons .btn {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .results-header h1 {
+        font-size: 2rem;
+    }
+
+    .main-result-card {
+        padding: 2rem;
+    }
+
+    .result-number {
+        font-size: 3rem;
+    }
+
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .goals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .action-buttons .btn {
+        width: 100%;
+    }
+
+    .comparison-bar {
+        flex-direction: column;
+        height: auto;
+        gap: 0.5rem;
+    }
+
+    .comparison-segment {
+        height: 40px;
+    }
+}

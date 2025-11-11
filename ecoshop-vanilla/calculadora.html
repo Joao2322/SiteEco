@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Pegada Ecológica - EcoShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/calculadora.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <span class="leaf-icon">🌿</span>
+                <span class="brand-name">EcoShop</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="calculadora.html" class="active">Calculadora</a></li>
+            </ul>
+            <button class="login-btn">Login</button>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="calculator-header">
+        <div class="container">
+            <h1>Calculadora de Pegada Ecológica</h1>
+            <p>Descubra seu impacto ambiental e receba recomendações personalizadas</p>
+        </div>
+    </section>
+
+    <!-- Wizard Container -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="wizard-container">
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar"></div>
+                    <div class="progress-steps">
+                        <div class="progress-step active">1</div>
+                        <div class="progress-step">2</div>
+                        <div class="progress-step">3</div>
+                        <div class="progress-step">4</div>
+                        <div class="progress-step">5</div>
+                    </div>
+                </div>
+
+                <!-- Step 1: Informações Pessoais -->
+                <div class="wizard-step">
+                    <h2>Etapa 1: Informações Pessoais</h2>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="idade">Idade *</label>
+                            <input type="number" id="idade" name="idade" required min="18" max="120">
+                        </div>
+                        <div class="form-group">
+                            <label for="pais">País *</label>
+                            <input type="text" id="pais" name="pais" required placeholder="Brasil">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="pessoasNaCasa">Quantas pessoas moram em sua casa? *</label>
+                        <input type="number" id="pessoasNaCasa" name="pessoasNaCasa" required min="1" max="10">
+                    </div>
+                </div>
+
+                <!-- Step 2: Hábitos de Consumo -->
+                <div class="wizard-step">
+                    <h2>Etapa 2: Hábitos de Consumo</h2>
+                    <div class="form-group">
+                        <label for="comprasOnline">Quantas compras online você faz por mês? *</label>
+                        <input type="number" id="comprasOnline" name="comprasOnline" required min="0" max="100">
+                    </div>
+                    <div class="form-group">
+                        <label>Tipos de produtos que você compra mais: *</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="tiposProdutos" value="roupas"> Roupas</label>
+                            <label><input type="checkbox" name="tiposProdutos" value="eletronicos"> Eletrônicos</label>
+                            <label><input type="checkbox" name="tiposProdutos" value="alimentos"> Alimentos</label>
+                            <label><input type="checkbox" name="tiposProdutos" value="livros"> Livros</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="devolucoes">Qual é a taxa de devolução de seus pedidos? *</label>
+                        <select id="devolucoes" name="devolucoes" required>
+                            <option value="">Selecione...</option>
+                            <option value="baixa">Baixa (0-10%)</option>
+                            <option value="media">Média (10-30%)</option>
+                            <option value="alta">Alta (30%+)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="comprasSustentaveis">Você compra produtos sustentáveis? *</label>
+                        <select id="comprasSustentaveis" name="comprasSustentaveis" required>
+                            <option value="">Selecione...</option>
+                            <option value="nunca">Nunca</option>
+                            <option value="raramente">Raramente</option>
+                            <option value="frequentemente">Frequentemente</option>
+                            <option value="sempre">Sempre</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Step 3: Transporte -->
+                <div class="wizard-step">
+                    <h2>Etapa 3: Transporte e Mobilidade</h2>
+                    <div class="form-group">
+                        <label for="transportePrincipal">Qual é seu meio de transporte principal? *</label>
+                        <select id="transportePrincipal" name="transportePrincipal" required>
+                            <option value="">Selecione...</option>
+                            <option value="carro">Carro</option>
+                            <option value="onibus">Ônibus</option>
+                            <option value="bicicleta">Bicicleta</option>
+                            <option value="aviao">Avião</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="kmSemanal">Quantos km você viaja por semana? *</label>
+                        <input type="number" id="kmSemanal" name="kmSemanal" required min="0" max="1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="transportePublico">Você usa transporte público? *</label>
+                        <select id="transportePublico" name="transportePublico" required>
+                            <option value="">Selecione...</option>
+                            <option value="nunca">Nunca</option>
+                            <option value="raramente">Raramente</option>
+                            <option value="frequentemente">Frequentemente</option>
+                            <option value="sempre">Sempre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="viagensAereas">Quantas viagens aéreas você faz por ano? *</label>
+                        <input type="number" id="viagensAereas" name="viagensAereas" required min="0" max="20">
+                    </div>
+                </div>
+
+                <!-- Step 4: Energia e Resíduos -->
+                <div class="wizard-step">
+                    <h2>Etapa 4: Energia e Resíduos</h2>
+                    <div class="form-group">
+                        <label for="consumoMensal">Consumo de energia mensal (kWh) *</label>
+                        <input type="number" id="consumoMensal" name="consumoMensal" required min="0" max="1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="energiaRenovavel">Sua energia é renovável? *</label>
+                        <select id="energiaRenovavel" name="energiaRenovavel" required>
+                            <option value="">Selecione...</option>
+                            <option value="nao">Não</option>
+                            <option value="parcial">Parcialmente</option>
+                            <option value="sim">Sim, 100%</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="lixoSemanal">Quanto de lixo você gera por semana (kg)? *</label>
+                        <input type="number" id="lixoSemanal" name="lixoSemanal" required min="0" max="50">
+                    </div>
+                    <div class="form-group">
+                        <label for="recicla">Você recicla? *</label>
+                        <select id="recicla" name="recicla" required>
+                            <option value="">Selecione...</option>
+                            <option value="nunca">Nunca</option>
+                            <option value="raramente">Raramente</option>
+                            <option value="frequentemente">Frequentemente</option>
+                            <option value="sempre">Sempre</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Step 5: Resumo -->
+                <div class="wizard-step">
+                    <h2>Etapa 5: Resumo e Resultado</h2>
+                    <div class="summary-box">
+                        <p>Clique em "Calcular Pegada" para visualizar seu resultado personalizado com recomendações específicas para reduzir seu impacto ambiental.</p>
+                        <div class="summary-info">
+                            <p>✓ Todos os dados foram preenchidos</p>
+                            <p>✓ Você está pronto para ver seus resultados</p>
+                            <p>✓ Receberá recomendações personalizadas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="wizard-buttons">
+                    <button class="btn btn-outline btn-prev">← Anterior</button>
+                    <button class="btn btn-primary btn-next">Próximo →</button>
+                    <button class="btn btn-primary btn-submit">Calcular Pegada</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="leaf-icon">🌿</span>
+                        <span>EcoShop</span>
+                    </div>
+                    <p>Consumo responsável para um planeta melhor.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Termos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EcoShop. Todos os direitos reservados. Desenvolvido para o ODS 12.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
